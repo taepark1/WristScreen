@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+*.iml
+local.properties
+.DS_Store
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+/dist/*
+!/dist/wristscreen-phone-2.0.apk
+!/dist/wristscreen-watch-2.0.1.apk

@@ -1,0 +1,343 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="갤럭시 워치8과 8BitDo Zero 2로 AnkiDroid를 복습하는 손목 화면 1.4 사용설명서"><title>손목 화면 1.4 사용설명서</title><style>:root{--ink:#173a34;--body:#213b36;--pine:#135d51;--line:#cedbd4;--mist:#edf5ef;--paper:#fffefa;--mute:#45645a;--serif:"Noto Serif CJK KR","Noto Serif KR","AppleMyungjo","Batang",serif;--sans:"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}html{scroll-padding:22px}body{margin:0;background:#f1f5f1;color:var(--body);font:16px/1.8 var(--sans);word-break:keep-all;overflow-wrap:anywhere}
+.shell{max-width:1450px;display:grid;grid-template-columns:236px minmax(0,1fr);margin:auto}aside{position:sticky;top:0;height:100vh;padding:45px 23px;background:#eff4ef;border-right:1px solid var(--line);overflow:auto}nav a{display:block;padding:10px 0;border-top:1px solid #d3dfd7;text-decoration:none;font-size:14px;font-weight:650}a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,summary:focus-visible,.pan:focus-visible{outline:3px solid #b17f26;outline-offset:3px}nav a:hover{color:#102e28;text-decoration:underline}.navtitle{font:700 24px/1.4 var(--serif);color:var(--ink);margin:0}.edition{font-size:13px;color:var(--mute);margin:5px 0 25px}.mobile-nav{display:none}main{background:var(--paper);min-width:0;border-right:1px solid var(--line)}
+.sheet{padding:38px clamp(24px,5vw,72px) 32px;max-width:1100px;margin:auto}.sheet+.sheet{border-top:1px solid var(--line)}
+.mast{margin-bottom:28px;padding:25px 32px 27px;color:#fcfff9;background:#164d42;border-radius:3px}.series{margin:0 0 12px;color:#dae9dd;font-size:13px;font-weight:600;letter-spacing:.035em}h1{font:700 clamp(28px,3.8vw,49px)/1.45 var(--serif);letter-spacing:-.05em;margin:0}.sub{margin:12px 0 0;color:#f1f8ee;font-size:16px}
+h2,h3,h4{color:var(--ink);line-height:1.45;break-after:avoid;letter-spacing:-.025em}h2{font-size:clamp(24px,2.8vw,34px);margin:4px 0 18px}h3{font-size:21px;margin:25px 0 9px}h4{font-size:17px;margin:18px 0 6px}p{margin:9px 0 14px}.chapter{font-size:13px;line-height:1.4;font-weight:700;color:var(--pine);margin:0 0 8px}.continuation{font-size:26px}.lead{font-size:18px;line-height:1.75}
+b,strong{font-weight:700;color:var(--ink)}ul,ol{padding-left:1.5em;margin:9px 0 16px}li{padding-left:.17em;margin:.38em 0}li p{margin:.4em 0}li::marker{color:var(--pine);font-weight:700}code{font:90%/1.4 "DejaVu Sans Mono",monospace;word-break:break-all;color:#284f46;background:#eaf1ec;border-radius:2px;padding:.06em .22em}
+table{border-collapse:collapse;width:100%;margin:14px 0 20px;font-size:14.5px;line-height:1.65}th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}th{background:#e1eee5;color:#183e35;font-weight:700;border-top:2px solid var(--pine)}tbody tr:nth-child(even){background:#f5f8f3}td:first-child{font-weight:550}td code{font-size:90%}
+figure{margin:21px 0 23px}figure svg{display:block;width:100%;height:auto}.pan{overflow-x:auto}.hint{display:none}.toc-paper{display:none}.skip{position:absolute;left:-100vw}.skip:focus{left:0;top:0;background:white;z-index:2}
+@media(max-width:830px){.shell{display:block}aside{display:none}.mobile-nav{display:block;padding:10px 24px;border-bottom:1px solid var(--line);background:#eef4ef}.mobile-nav summary{font-weight:650;color:var(--pine);cursor:pointer}.sheet{padding:26px 22px}.mast{padding:21px 19px}.lead{font-size:16px}table{font-size:13.5px}td,th{padding:7px 6px}}
+@media(max-width:560px){body{font-size:15px}.pan svg{min-width:570px}.hint{display:block;color:var(--mute);font-size:12px;margin-top:5px}h3{font-size:19px}.sheet{padding:22px 17px}th,td{overflow-wrap:anywhere}.sub{font-size:14px}}
+@page{size:A4;margin:15mm 16mm 16mm;@top-left{content:"손목 화면 1.4  /  프로그램 설명서";font:8pt "Noto Sans CJK KR",sans-serif;color:#46655a}@bottom-right{content:counter(page) "  /  " counter(pages);font:8pt "Noto Sans CJK KR",sans-serif;color:#46655a}}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body,main{background:white}.shell{display:block;max-width:none}aside,.mobile-nav,.skip,.hint{display:none!important}main{border:0}.sheet{margin:0;max-width:none;padding:1mm 0 0;break-before:page}.sheet:first-child{break-before:auto}.sheet+.sheet{border:0}
+body{font:10.6pt/1.59 var(--sans);color:#1e3732}.mast{border-radius:0;padding:5mm 6mm;margin:0 0 5mm}.series{font-size:8.1pt;margin:0 0 1.8mm}h1{font-size:26pt;line-height:1.4}.sub{font-size:10.3pt;margin:1.5mm 0 0}.lead{font-size:11pt;line-height:1.55}.chapter{font-size:8.6pt;margin:0 0 1.2mm}
+h2,.continuation{font-size:21pt;line-height:1.35;margin:0 0 4mm}h3{font-size:14pt;margin:5mm 0 1.5mm}h4{font-size:11.5pt;margin:3mm 0 1mm}p{margin:1.7mm 0 2.7mm}li{margin:1.5mm 0}ul,ol{margin:2mm 0 3mm;padding-left:1.48em}li p{margin:0}figure{break-inside:avoid;margin:3mm 0 4mm}.pan{overflow:visible}.pan svg{min-width:0;width:100%;max-height:85mm}table{font-size:9.3pt;line-height:1.52;margin:3mm 0 4mm}th,td{padding:1.6mm 2mm}tr{break-inside:avoid}code{font-size:8.2pt}td code{font-size:8.1pt}.toc-paper{display:block;margin:0 0 4mm;font-size:8.5pt;line-height:1.7}.toc-paper a{display:inline;border:0;padding:0;margin-right:3mm;font-size:8.5pt;font-weight:500}
+}
+
+@media print{.sheet:not(:first-child){font-size:11.5pt;line-height:1.69}.sheet:not(:first-child) table{font-size:10.1pt;line-height:1.58}.sheet:not(:first-child) td,.sheet:not(:first-child) th{padding:1.8mm 2.1mm}.sheet:not(:first-child) code{font-size:8.8pt}}
+</style></head><body><a class="skip" href="#main">본문으로 이동</a><div class="shell"><aside><p class="navtitle">손목 화면</p><p class="edition">1.4 사용설명서</p><nav aria-label="목차"><a href="#chapter-1">업데이트와 두 가지 복습</a><a href="#chapter-2">설치와 사용</a><a href="#chapter-3">카드와 복습 기록</a><a href="#chapter-4">운영과 시험</a><a href="#chapter-5">요구사항과 검증</a></nav></aside><details class="mobile-nav"><summary>설명서 목차</summary><nav aria-label="모바일 목차"><a href="#chapter-1">업데이트와 두 가지 복습</a><a href="#chapter-2">설치와 사용</a><a href="#chapter-3">카드와 복습 기록</a><a href="#chapter-4">운영과 시험</a><a href="#chapter-5">요구사항과 검증</a></nav></details><main id="main"><section id="chapter-1" class="sheet"><header class="mast"><p class="series">안드로이드 · Wear OS　/　2026.12.08</p><h1>손목 화면 1.4 사용설명서</h1><p class="sub">갤럭시 워치8과 8BitDo Zero 2로 AnkiDroid 단어장 복습하기</p></header><nav class="toc-paper" aria-label="목차"><a href="#chapter-1">업데이트와 두 가지 복습</a><a href="#chapter-2">설치와 사용</a><a href="#chapter-3">카드와 복습 기록</a><a href="#chapter-4">운영과 시험</a><a href="#chapter-5">요구사항과 검증</a></nav><p class="chapter">1장　업데이트와 두 가지 복습</p><h2>워치 업데이트부터 결정하기</h2><p class="lead">Zero 2로 휴대폰의 AnkiDroid를 조작하고 워치로 같은 화면을 보려면 <strong>휴대폰만 1.4로 업데이트</strong>하세요. 이미 설치한 워치 1.3은 그대로 사용할 수 있습니다. 워치용 APK를 다시 설치할 시점은 휴대폰에서 <strong>Anki 덱으로 복습</strong>을 쓰기로 했을 때입니다.</p>
+<table>
+<thead>
+<tr class="header">
+<th>원하는 사용법</th>
+<th>휴대폰 손목 화면</th>
+<th>워치 손목 화면</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>원래 AnkiDroid 화면과 기존 버튼 설정을 쓰고, 주머니에 넣으면 휴대폰 패널 끄기</td>
+<td><strong>1.4</strong> · 워치 선택 및 공유</td>
+<td><strong>1.3으로 가능</strong> · 1.4도 지원</td>
+</tr>
+<tr class="even">
+<td>텍스트 단어장의 질문과 답을 워치에 직접 표시하고 Zero 2로 평가하기</td>
+<td><strong>1.4</strong> · Anki 덱으로 복습</td>
+<td><strong>1.4 필요</strong></td>
+</tr>
+</tbody>
+</table>
+<figure><div class="pan" tabindex="0" aria-label="일반 화면 공유와 Anki 덱 복습에서 입력, 표시, 평가 저장을 맡는 기기"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="396" viewBox="0 0 760 396"
+     role="img" aria-labelledby="routes-title routes-desc" xml:lang="ko">
+  <title id="routes-title">휴대폰 화면 공유와 Anki 덱 복습의 연결 경로</title>
+  <desc id="routes-desc">두 경로 모두 Zero 2를 휴대폰에 페어링한 예이다. 화면 공유에서는 AnkiDroid가 조작과 저장을 맡고 휴대폰 화면이 블루투스로 워치에 전달된다. 휴대폰 앱 1.4는 워치 앱 1.3 또는 1.4와 화면을 공유할 수 있다. 두 앱이 모두 1.4인 덱 복습에서는 휴대폰이 카드를 보내고 워치가 표시 확인을 돌려보낸다. 사용자가 선택한 평가는 같은 휴대폰의 AnkiDroid에 기록된다.</desc>
+  <defs>
+    <marker id="routes-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1.5 1.5 L8 5 L1.5 8.5" fill="none" stroke="#276759" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g font-family="Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#163d37">
+    <rect x="2" y="2" width="756" height="163" rx="14" fill="#f1f6f4" stroke="#c4d8d0"/>
+    <text x="22" y="40" font-size="25" font-weight="700">휴대폰 화면 공유</text>
+    <text x="736" y="37" text-anchor="end" font-size="16" fill="#39594f">휴대폰 앱 1.4 · 워치 앱 1.3 또는 1.4</text>
+
+    <g stroke="#87aa9d" stroke-width="1.4" fill="white">
+      <rect x="22" y="64" width="136" height="77" rx="9"/>
+      <rect x="224" y="64" width="227" height="77" rx="9"/>
+      <rect x="564" y="64" width="173" height="77" rx="9"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="90" y="94" font-size="21" font-weight="700">Zero 2</text>
+      <text x="90" y="121" font-size="16">휴대폰에 연결</text>
+      <text x="337.5" y="94" font-size="19" font-weight="700">휴대폰 · AnkiDroid</text>
+      <text x="337.5" y="121" font-size="16">카드 조작과 평가 저장</text>
+      <text x="650.5" y="94" font-size="20" font-weight="700">갤럭시 워치</text>
+      <text x="650.5" y="121" font-size="16">휴대폰 화면 표시</text>
+      <g font-size="15" fill="#285e51">
+        <text x="191" y="94">버튼</text>
+        <text x="507.5" y="94">화면 전송</text>
+      </g>
+    </g>
+    <g stroke="#276759" stroke-width="2" fill="none" marker-end="url(#routes-arrow)">
+      <path d="M164 106 H217"/>
+      <path d="M457 106 H557"/>
+    </g>
+
+    <rect x="2" y="177" width="756" height="217" rx="14" fill="#eaf6f0" stroke="#bad8c8"/>
+    <text x="22" y="215" font-size="25" font-weight="700">Anki 덱으로 복습</text>
+    <text x="736" y="212" text-anchor="end" font-size="16" fill="#39594f">휴대폰 앱 1.4 · 워치 앱 1.4</text>
+    <g stroke="#78a591" stroke-width="1.4" fill="white">
+      <rect x="22" y="239" width="136" height="85" rx="9"/>
+      <rect x="224" y="239" width="227" height="85" rx="9"/>
+      <rect x="564" y="239" width="173" height="85" rx="9"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="90" y="274" font-size="21" font-weight="700">Zero 2</text>
+      <text x="90" y="302" font-size="16">휴대폰에 연결</text>
+      <text x="337.5" y="274" font-size="19" font-weight="700">휴대폰 · 손목 화면</text>
+      <text x="337.5" y="302" font-size="16">AnkiDroid 덱에서 읽기</text>
+      <text x="650.5" y="274" font-size="20" font-weight="700">갤럭시 워치</text>
+      <text x="650.5" y="302" font-size="16">질문과 정답 표시</text>
+      <g font-size="15" fill="#285e51">
+        <text x="191" y="273">버튼</text>
+        <text x="507.5" y="258">카드 전송</text>
+        <text x="507.5" y="298">표시 확인</text>
+      </g>
+    </g>
+    <g stroke="#276759" stroke-width="2" fill="none" marker-end="url(#routes-arrow)">
+      <path d="M164 285 H217"/>
+      <path d="M457 269 H557"/>
+      <path d="M558 308 H458"/>
+    </g>
+    <rect x="22" y="340" width="715" height="38" rx="7" fill="#fff2d7" stroke="#d4b575"/>
+    <text x="379.5" y="365" text-anchor="middle" font-size="17" font-weight="600" fill="#634819">정답을 본 뒤 선택한 평가는 같은 휴대폰의 AnkiDroid에 기록됩니다.</text>
+  </g>
+</svg>
+</div><figcaption class="hint">그림을 좌우로 밀어 읽을 수 있습니다.</figcaption></figure>
+
+<h3 id="주머니에-넣기-전에-기억할-차이">주머니에 넣기 전에 기억할 차이</h3>
+<p><strong>근접 센서</strong>는 휴대폰 위쪽을 가리면 지원 기기의 패널을 끕니다. Zero 2를 휴대폰에 연결해 쓰는 동안에는 <strong>전원 버튼을 누르지 말고</strong> 넣으세요. 전원 버튼을 눌러 휴대폰을 잠그면 게임패드 입력이나 화면 공유가 멈출 수 있습니다.</p>
+<p>워치에 <strong>고정</strong> 표시가 보이면 지금 읽는 카드 한 장을 보관하고 있는 상태입니다. 라이브로 다음 카드를 보려면 워치 화면을 다시 길게 눌러 고정을 푸세요.</p>
+</section><section id="chapter-2" class="sheet"><p class="chapter">2장　설치와 사용</p><h2>설치하고 주머니에서 복습하기</h2><h3 id="원래-ankidroid-화면으로-복습하기">원래 AnkiDroid 화면으로 복습하기</h3>
+<p>이미 Zero 2로 AnkiDroid를 조작할 수 있다면 리모컨 페어링과 버튼 설정은 그대로 사용합니다. 처음 연결할 때는 꺼진 Zero 2에서 <strong>B + Start</strong>로 Android 게임패드 모드를 켜고, <strong>Select를 3초</strong> 눌러 휴대폰 블루투스 목록의 <strong>8BitDo Zero 2 gamepad</strong>를 선택하세요. <a href="https://download.8bitdo.com/Manual/Controller/Zero2/Zero2_Manual.pdf">Zero 2 공식 설명서</a></p>
+<ol type="1">
+<li><strong>휴대폰을 업데이트합니다.</strong> 휴대폰에서 <code>wristscreen-phone-1.4.apk</code>를 열고 <strong>업데이트</strong>를 누르세요. 워치에 손목 화면 1.3이 있으면 바로 다음 단계로 가세요.</li>
+<li><strong>휴대폰에서 공유를 시작합니다.</strong> 손목 화면의 <strong>워치 선택 및 공유</strong>를 누르고 워치를 선택하세요. 요청 시 <strong>근처 기기</strong>를 허용합니다. Android 화면 공유 창에서 공유를 승인하고 AnkiDroid의 복습 화면을 엽니다.</li>
+<li><strong>워치를 연결합니다.</strong> 워치에서 <strong>손목 화면</strong>을 열고 휴대폰 이름을 누르세요. 단어가 보이면 휴대폰의 손목 화면 알림을 펼쳐 <strong>주머니 센서 켜기</strong>를 누른 뒤 알림창을 닫으세요.</li>
+<li><strong>책상에서 먼저 시험합니다.</strong> 손으로 휴대폰 위쪽을 가려 패널이 꺼지는지 보세요. 가린 채 Zero 2로 답을 열고 다음 카드를 넘기세요. 워치가 두 번 모두 따라오면 그 상태로 휴대폰을 주머니에 넣습니다.</li>
+</ol>
+<h4 id="워치-화면을-맞추고-공유-마치기">워치 화면을 맞추고 공유 마치기</h4>
+<table>
+<thead>
+<tr class="header">
+<th>하고 싶은 일</th>
+<th>워치에서 하는 조작</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>작은 글자를 읽거나 잘린 부분 보기</td>
+<td>두 손가락을 벌려 확대하고, 한 손가락으로 끌어 읽을 부분으로 이동합니다.</td>
+</tr>
+<tr class="even">
+<td>원본 전체와 화면 채우기 전환</td>
+<td>두 번 탭합니다. 다음 카드가 와도 현재 배율은 유지됩니다.</td>
+</tr>
+<tr class="odd">
+<td>한 카드만 계속 읽기</td>
+<td>길게 눌러 <strong>고정</strong>을 켭니다. 라이브 화면으로 돌아오려면 다시 길게 누르거나 뒤로가기를 누르세요.</td>
+</tr>
+</tbody>
+</table>
+<p>복습을 마치면 휴대폰 알림에서 <strong>공유 중지</strong>를 누르세요.</p>
+<h4 id="워치에-apk를-설치하거나-업데이트할-때">워치에 APK를 설치하거나 업데이트할 때</h4>
+<p>휴대폰 설치 앱과 워치를 같은 Wi-Fi에 연결하고 워치의 <strong>ADB 디버깅</strong>과 <strong>무선 디버깅</strong>을 켭니다. 이미 페어링했다면 <strong>무선 디버깅 기본 화면</strong>에서 현재 IP와 접속 포트를 확인하세요. 6자리 코드가 있는 <strong>새 기기 페어링</strong> 창에는 처음 등록할 때 쓰는 별도의 포트가 나옵니다.</p>
+<p>Bugjaeger에서는 연결된 워치를 선택하고 <strong>Packages → +</strong>에서 <code>wristscreen-watch-1.4.apk</code>를 고르세요. Wear Installer 2에서는 <strong>Custom APK</strong>로 설치합니다. 설치를 마치면 무선 디버깅을 끌 수 있습니다. 손목 화면은 블루투스로 카드를 전송합니다.</p>
+</section><section id="chapter-2-2" class="sheet"><p class="chapter">2장　설치와 사용</p><h2>텍스트 덱을 워치에서 직접 복습하기</h2><p>센서를 가리자 휴대폰은 꺼졌는데 워치에서 같은 카드만 보인다면 이 방식을 써 보세요. 손목 화면이 AnkiDroid에서 예정된 단어와 뜻을 읽어 워치용 화면을 그립니다.</p>
+<ol type="1">
+<li><strong>휴대폰과 워치를 모두 1.4로 업데이트</strong>하고, 휴대폰의 <strong>AnkiDroid 2.24 이상</strong>에서 복습할 덱을 한 번 여세요.</li>
+<li>휴대폰 손목 화면에서 <strong>Anki 덱으로 복습 → 워치 → 덱</strong> 순으로 선택합니다. 처음 요청하는 <strong>AnkiDroid 데이터 접근</strong>은 카드를 읽고 평가를 저장하는 데 쓰입니다. 선택한 덱은 AnkiDroid의 현재 덱이 됩니다.</li>
+<li>워치에서 <strong>손목 화면</strong>을 열고 휴대폰을 선택합니다. 질문이 보이면 휴대폰에서 <strong>Zero 2 주머니 모드</strong>를 열고 전원 버튼을 누르지 않은 채 넣으세요.</li>
+<li>질문에서 <strong>A / B / X / Y</strong> 중 하나를 눌러 정답을 엽니다. 정답을 읽고 아래 버튼 하나를 누르면 AnkiDroid에 평가가 저장되고 다음 복습 카드가 표시됩니다.</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>정답을 본 뒤 누르는 버튼</th>
+<th>Y</th>
+<th>X</th>
+<th>B</th>
+<th>A</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AnkiDroid에 저장할 평가</td>
+<td>다시</td>
+<td>어려움</td>
+<td>알맞음(Good)</td>
+<td>쉬움</td>
+</tr>
+</tbody>
+</table>
+<p><strong>예를 들어 B를 한 번 누르면 답이 열리고, 답을 읽은 뒤 B를 한 번 더 누르면 ‘알맞음’이 저장됩니다.</strong> 이 표는 덱 복습과 Zero 2의 Android 게임패드 모드 기준입니다. 일반 화면 공유에서는 AnkiDroid에서 정한 버튼 설정을 따릅니다.</p>
+<h4 id="센서와-잠금-선택">센서와 잠금 선택</h4>
+<ul>
+<li>센서를 가렸을 때 게임패드도 멈춘다면 휴대폰을 꺼내 <strong>화면 한 곳을 2초</strong> 눌러 주머니 모드를 나갑니다. <strong>근접 센서로 휴대폰 패널 끄기</strong> 체크를 풀고 주머니 모드를 다시 여세요. 이때는 패널이 켜진 채로 어두운 검은 화면을 표시하고 실수 터치를 막습니다.</li>
+<li><strong>휴대폰 전원 버튼으로 잠가야 한다면</strong> 워치가 Zero 2를 직접 페어링하고 게임패드 입력을 받을 수 있을 때 덱 복습을 사용할 수 있습니다. 이 경우 워치 앱을 앞에 띄워 두세요. 워치8과 Zero 2의 직접 페어링은 실기기 확인이 필요합니다.</li>
+<li><strong>이미지·음성·스크립트가 필요한 카드</strong>나 워치에 담기 어려운 긴 카드에는 일반 화면 공유를 사용하세요. 덱 복습 모드는 이런 카드에서 안내를 표시하고 평가를 멈춥니다. 복습을 마칠 때는 휴대폰의 Anki 복습 알림에서 <strong>복습 종료</strong>를 누르세요.</li>
+</ul>
+</section><section id="chapter-3" class="sheet"><p class="chapter">3장　카드와 복습 기록</p><h2>카드 한 장의 평가가 기록되기까지</h2><p>워치에 <strong>retain</strong>이 보입니다. 뜻을 떠올리고 Zero 2의 B를 누르면 <strong>유지하다</strong>가 나타납니다. 이때까지 새로 생긴 복습 기록은 <strong>0건</strong>입니다. 정답을 읽고 얼마나 잘 기억했는지 평가하면 휴대폰의 AnkiDroid가 결과를 기록하고 다음 일정을 정합니다.</p>
+<h3 id="어떤-화면에서-b를-눌렀을까요">어떤 화면에서 B를 눌렀을까요?</h3>
+<p><strong>워치 선택 및 공유</strong>에서는 휴대폰에 열린 AnkiDroid를 그대로 봅니다. Zero 2는 휴대폰 AnkiDroid에 설정한 키 배치대로 동작합니다. 그림은 워치에서 원래 서식으로 보고, 소리는 휴대폰이나 연결된 이어폰으로 듣습니다. 전체 화면을 공유하면 다른 앱으로 전환했을 때 그 화면도 워치에 보일 수 있습니다. Android가 공유 대상을 고르게 하면 AnkiDroid 하나를 선택할 수 있습니다.</p>
+<p><strong>Anki 덱으로 복습</strong>에서는 휴대폰의 손목 화면이 선택한 덱에서 지금 풀 카드를 읽고, 글자를 워치 크기에 맞춰 보냅니다. 이 모드는 휴대폰 화면 캡처를 사용하지 않습니다. 전송은 선택한 워치와의 블루투스 연결 안에서 이뤄집니다. 아래 예시는 휴대폰에 Zero 2를 연결하고 <strong>Zero 2 주머니 모드</strong>를 연 경우입니다.</p>
+<h3 id="retain에서-다음-문제까지">‘retain’에서 다음 문제까지</h3>
+<figure><div class="pan" tabindex="0" aria-label="질문 표시 확인, 정답 공개, B로 평가, 저장 확인 및 다음 카드 전송 순서"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410"
+     role="img" aria-labelledby="review-title review-desc" xml:lang="ko">
+  <title id="review-title">휴대폰에 연결한 Zero 2로 단어 카드 한 장 복습하기</title>
+  <desc id="review-desc">Anki 덱으로 복습 모드에서 워치에 질문 retain이 그려지면 표시 확인을 보낸다. 사용자가 휴대폰에 연결한 Zero 2의 B 버튼을 누르면 워치에 정답 유지하다가 표시되고 다시 확인 신호가 전송된다. 정답을 읽은 뒤 B를 한 번 더 누르면 알맞음으로 평가한다. 같은 휴대폰의 AnkiDroid가 평가를 한 번 기록하고 다음 복습 차례의 카드를 워치로 보낸다.</desc>
+  <defs>
+    <marker id="review-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1.5 1.5 L8 5 L1.5 8.5" fill="none" stroke="#276759" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g font-family="Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#163d37">
+    <rect x="2" y="2" width="756" height="406" rx="14" fill="#fbfdfb" stroke="#c4d8d0"/>
+    <g text-anchor="middle" font-size="21" font-weight="700">
+      <text x="159" y="35">워치 · Anki 덱으로 복습</text>
+      <text x="601" y="35">휴대폰 · Zero 2 연결</text>
+    </g>
+    <g stroke-width="1.4">
+      <rect x="24" y="52" width="270" height="70" rx="9" fill="#e2f4e9" stroke="#80ad98"/>
+      <rect x="466" y="52" width="270" height="70" rx="9" fill="white" stroke="#9ab5aa"/>
+      <rect x="24" y="169" width="270" height="70" rx="9" fill="#edf7f1" stroke="#80ad98"/>
+      <rect x="466" y="169" width="270" height="70" rx="9" fill="white" stroke="#9ab5aa"/>
+      <rect x="466" y="279" width="270" height="70" rx="9" fill="#fff0cd" stroke="#c8a65e"/>
+      <rect x="24" y="279" width="270" height="70" rx="9" fill="#f2f7f4" stroke="#91afa0"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="159" y="78" font-size="16">질문</text>
+      <text x="159" y="107" font-size="25" font-weight="700">retain</text>
+      <text x="601" y="81" font-size="19" font-weight="700">Zero 2의 B 누르기</text>
+      <text x="601" y="106" font-size="16">정답 공개</text>
+      <text x="159" y="195" font-size="16">정답</text>
+      <text x="159" y="224" font-size="24" font-weight="700">유지하다</text>
+      <text x="601" y="198" font-size="19" font-weight="700">B 한 번 더 누르기</text>
+      <text x="601" y="223" font-size="16">알맞음(Good) 선택</text>
+      <text x="601" y="309" font-size="20" font-weight="700" fill="#634819">평가 1회 저장</text>
+      <text x="601" y="334" font-size="16" fill="#634819">같은 휴대폰의 AnkiDroid</text>
+      <text x="159" y="309" font-size="20" font-weight="700">다음 카드</text>
+      <text x="159" y="334" font-size="16">복습 차례에 맞춰 표시</text>
+      <g font-size="15" fill="#285e51">
+        <text x="380" y="80">표시 확인</text>
+        <text x="380" y="140">정답 전송</text>
+        <text x="380" y="197">표시 확인</text>
+        <text x="380" y="307">다음 카드 전송</text>
+      </g>
+    </g>
+    <g stroke="#276759" stroke-width="2" fill="none" marker-end="url(#review-arrow)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M301 91 H459"/>
+      <path d="M601 127 V148 H159 V161"/>
+      <path d="M301 208 H459"/>
+      <path d="M601 245 V271"/>
+      <path d="M458 318 H301"/>
+    </g>
+    <path d="M24 366 H736" fill="none" stroke="#c4d8d0"/>
+    <text x="380" y="391" text-anchor="middle" font-size="16" fill="#39594f">표시 확인(ACK)은 워치가 질문 또는 정답을 화면에 그린 뒤 보내는 신호입니다.</text>
+  </g>
+</svg>
+</div><figcaption class="hint">그림을 좌우로 밀어 읽을 수 있습니다.</figcaption></figure>
+
+<p><strong>질문에서 답을 여는 B</strong>와 <strong>정답에서 평가를 저장하는 B</strong>는 역할이 다릅니다. 평가 전에 복습을 끝내면 이 카드의 복습 횟수는 그대로입니다. ‘다시’를 선택했거나 학습 단계가 남아 있으면, 일정에 따라 같은 카드가 다시 나올 수 있습니다.</p>
+</section><section id="chapter-3-2" class="sheet"><p class="chapter">3장　카드와 복습 기록</p><h2>지난 카드의 B가 뒤늦게 도착하면</h2><p>앞면과 뒷면에는 각각 다른 번호가 붙습니다. 워치는 카드를 실제로 그린 뒤 휴대폰에 그 번호로 <strong>표시 확인(ACK)</strong>을 보냅니다. 그때부터 휴대폰은 해당 면의 입력을 받습니다. 워치 화면을 끄거나 카드를 고정하면 입력이 멈춥니다. 이미 처리한 뒷면 번호로 B가 다시 도착해도 다음 카드에 평가를 쓰지 않습니다.</p>
+<p>코드에서 이 순서를 따라가려면 다음 세 곳을 보세요.</p>
+<ul>
+<li><code>watch/MainActivity.acknowledgeDrawnCard()</code>가 워치에 그린 면의 번호를 회신합니다.</li>
+<li><code>phone/AnkiStudyService.accept()</code>가 번호와 허용 동작을 확인합니다. 질문에서는 답을 열고, 정답에서는 평가를 제출합니다.</li>
+<li><code>phone/AnkiReviewApi.answer()</code>가 덱과 카드, 기존 복습 횟수를 대조해 평가를 보내고 횟수가 1 늘었는지 읽습니다. 확인되면 서비스가 <code>showNext()</code>로 다음 문제를 가져옵니다.</li>
+</ul>
+<p><strong>저장 여부를 확인할 수 없다는 안내가 뜨면</strong> 휴대폰 AnkiDroid에서 그 카드의 복습 기록을 확인합니다. AnkiDroid가 기록을 쓴 뒤 응답이 끊겼을 수 있습니다. 이 경우 앱은 같은 평가를 자동으로 다시 보내지 않습니다.</p>
+<h3 id="두-앱이-보내는-jpeg에는-어떤-차이가-있을까요">두 앱이 보내는 JPEG에는 어떤 차이가 있을까요?</h3>
+<p>일반 화면 공유에서는 카드가 바뀔 때 긴 변 최대 640픽셀의 미리보기를 초당 최대 6장 보냅니다. 변화가 멎고 약 0.4초가 지나면, 같은 카드의 글자를 더 선명하게 읽도록 정지 화면을 한 번 더 보냅니다. 세로 기준 최대 1080 × 2400픽셀이며 실제 도착 속도와 해상도는 내용과 블루투스 연결 상태에 따라 달라집니다.</p>
+<p>덱 복습에서는 <code>AnkiCardRenderer.render()</code>가 질문과 정답을 각각 800 × 800픽셀로 그립니다. 글을 원형 워치 안에 들어오는 영역에 배치합니다. 폰트나 화면 배율이 달라져도 복습 결과는 휴대폰 AnkiDroid에 남습니다.</p>
+<h3 id="워치-13은-왜-일반-공유에만-쓸-수-있을까요">워치 1.3은 왜 일반 공유에만 쓸 수 있을까요?</h3>
+<p>워치 1.3도 새 JPEG를 받을 때마다 화면을 갱신합니다. 이 동작만으로 일반 화면 공유가 가능합니다. 덱 복습에서는 휴대폰이 새 카드 면을 보낸 뒤 <strong>그 면이 워치에 그려졌다는 회신</strong>을 기다립니다. 워치 1.3에는 이 회신 기능이 없어 첫 단어가 보이더라도 평가를 진행할 수 없습니다. 첫 카드가 확인되지 않은 채 약 8초가 지나면 휴대폰에 워치 화면과 앱 버전을 확인하라는 안내가 뜹니다.</p>
+</section><section id="chapter-4" class="sheet"><p class="chapter">4장　운영과 시험</p><h2>운영과 시험</h2><h3 id="연습-덱으로-카드-한-장-평가하기">연습 덱으로 카드 한 장 평가하기</h3>
+<p>휴대폰과 워치에 손목 화면 1.4를 설치합니다. AnkiDroid에 ‘워치 연습’ 덱을 만들고 기본 카드 두 장을 추가하세요. 앞면과 뒷면은 각각 ‘하늘 / sky’, ‘바다 / sea’로 적습니다. 오늘 볼 카드가 두 장인지 확인하고 Zero 2를 휴대폰에 연결하세요.</p>
+<ol type="1">
+<li>휴대폰에서 <strong>Anki 덱으로 복습</strong>을 누릅니다. <strong>근처 기기</strong>와 <strong>AnkiDroid 데이터 접근</strong>을 허용하고 워치와 ‘워치 연습’ 덱을 고릅니다. 워치에서 손목 화면을 열어 휴대폰 이름을 누르세요.</li>
+<li>워치에 <strong>질문</strong>과 한글 단어가 보이면 그 단어를 메모합니다. 휴대폰에서 <strong>Zero 2 주머니 모드</strong>를 열고 B를 한 번 누르세요. 워치에 <strong>정답 · 평가</strong>와 해당 영어 뜻이 나타나야 합니다.</li>
+<li>정답을 읽고 B를 다시 한 번 누릅니다. 이번에는 <strong>알맞음(Good)</strong> 평가가 저장되고 다음 질문이 표시됩니다. 휴대폰 화면 한 곳을 2초간 눌러 주머니 모드를 나간 뒤 <strong>Anki 복습 종료</strong>를 누르세요.</li>
+<li>AnkiDroid의 카드 탐색기에서 메모한 단어를 찾아 <strong>카드 정보</strong>를 엽니다. 방금 시각의 복습 기록에 Good 평가 한 건이 있으면 통과입니다. 저장 여부를 확인하라는 안내가 뜬 경우에도 이 기록을 먼저 확인하세요.</li>
+</ol>
+<h3 id="주머니에-넣기-전-확인">주머니에 넣기 전 확인</h3>
+<p>기존 AnkiDroid 화면을 쓰려면 <strong>워치 선택 및 공유</strong>로 시작하세요. 워치에 카드가 뜨면 휴대폰의 공유 알림을 펼쳐 <strong>주머니 센서 켜기</strong>를 누릅니다. 전원 버튼을 누르지 않고 센서를 손으로 가린 채 Zero 2로 답을 여세요. 휴대폰 패널이 꺼지고 워치에 새 답이 뜨는지 각각 확인합니다.</p>
+<h3 id="어디에서-멈췄나요">어디에서 멈췄나요?</h3>
+<table>
+<thead>
+<tr class="header">
+<th>보이는 증상</th>
+<th>확인하고 할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>설치 앱에서 대기 중이고 워치에 손목 화면이 없음</td>
+<td>같은 Wi-Fi인지 확인합니다. 무선 디버깅의 6자리 코드로 페어링한 다음, 기본 화면에 표시된 <strong>접속 포트</strong>로 연결해 워치용 APK를 설치하세요.</td>
+</tr>
+<tr class="even">
+<td>앱이 열리지만 카드가 그대로임</td>
+<td>워치에 <strong>고정</strong>이 보이면 길게 눌러 풉니다. 일반 공유 중 휴대폰을 잠갔다면 잠금을 풀고 공유를 다시 승인하세요.</td>
+</tr>
+<tr class="odd">
+<td>공유 알림이나 센서 버튼이 안 보임</td>
+<td>휴대폰 설정에서 손목 화면의 알림을 허용하고, 워치 연결 후 <strong>일반 화면 공유 알림</strong>을 펼칩니다. 근접 화면 끄기를 지원하는 기기에 센서 버튼이 표시됩니다.</td>
+</tr>
+<tr class="even">
+<td>센서를 가릴 때만 리모컨이 멈춤</td>
+<td>덱 복습에서는 주머니 모드를 나온 뒤 <strong>근접 센서로 휴대폰 패널 끄기</strong> 체크를 풀고 다시 엽니다. 낮은 밝기의 검은 화면에서 같은 카드를 시험하세요.</td>
+</tr>
+</tbody>
+</table>
+</section><section id="chapter-5" class="sheet"><p class="chapter">5장　요구사항과 검증</p><h2>요구사항과 검증</h2><h3 id="14에서-확인한-동작">1.4에서 확인한 동작</h3>
+<p>Android 35 모의 환경에서 휴대폰 앱과 워치 앱을 연결했습니다. 실제 앱 코드가 카드를 JPEG로 그리고 워치가 해독해 화면에 그렸습니다. 블루투스 소켓, 게임패드, AnkiDroid 데이터 제공자는 시험용으로 구성했습니다.</p>
+<table>
+<thead>
+<tr class="header">
+<th>요구사항</th>
+<th>구현 지점</th>
+<th>시험 방법과 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>원형 화면 안에 단어와 뜻 표시</td>
+<td><code>AnkiCardRenderer.render</code></td>
+<td>한글 단어와 한·영 예문을 800×800 JPEG로 만들고 픽셀을 검사했습니다. 글자 전체가 원 안에 들었습니다.</td>
+</tr>
+<tr class="even">
+<td>보이는 정답에 평가 한 번 저장</td>
+<td><code>AnkiStudyService.acknowledge</code>, <code>AnkiReviewApi.answer</code></td>
+<td>워치가 그린 정답에서 B를 누른 직후 같은 평가를 한 번 더 보냈습니다. Good 한 건이 기록됐고 다음 질문이 표시됐습니다.</td>
+</tr>
+<tr class="odd">
+<td>지원할 수 없는 카드에서 평가 중단</td>
+<td><code>AnkiStudyService.blockStudy</code></td>
+<td>뒷면이 이미지 한 장인 카드를 열었습니다. 워치에 안내가 표시되고 평가 기록은 0건이었습니다.</td>
+</tr>
+<tr class="even">
+<td>휴대폰에 연결한 Zero 2로 복습</td>
+<td><code>AnkiPocketActivity.dispatchKeyEvent</code></td>
+<td>모의 외장 게임패드로 Y/X/B/A를 누를 때 각각 다시·어려움·알맞음·쉬움이 저장됐습니다. 휴대폰이 잠긴 상태에서는 입력이 차단됐습니다.</td>
+</tr>
+<tr class="odd">
+<td>연결이 끊긴 정답에 뒤늦게 평가하지 않기</td>
+<td><code>AnkiStudyService.accept</code></td>
+<td>정답을 고정하고 연결을 끊었다가 다시 이었습니다. 이전 정답의 입력은 무시됐고 같은 카드의 질문부터 다시 표시됐습니다.</td>
+</tr>
+<tr class="even">
+<td>기존 워치에서 일반 공유 계속 사용</td>
+<td><code>Wire.readFrame</code></td>
+<td>휴대폰 1.4가 다른 화면 세 장을 연이어 보냈습니다. 워치 1.3의 수신 코드가 세 장 모두 표시했습니다.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="내-기기에서-확인할-항목">내 기기에서 확인할 항목</h3>
+<ul>
+<li><strong>근접 센서와 리모컨</strong> — 손으로 센서를 가렸을 때 실제 패널이 꺼지는지, 그 상태에서 B를 눌렀을 때 워치의 ‘질문’이 ‘정답 · 평가’로 바뀌는지 확인하세요. 모의 시험에서는 화면 끄기 요청과 해제까지 확인했습니다.</li>
+<li><strong>휴대폰을 잠근 상태</strong> — Zero 2를 워치에 직접 연결할 수 있는 경우, 덱 복습을 시작하고 휴대폰을 잠그세요. 워치 앱을 연 채 B로 답을 열고 다시 B로 평가합니다. 연습 카드의 기록 한 건을 확인하세요. 이 경로는 휴대폰 잠금을 모의한 시험에서 통과했습니다.</li>
+<li><strong>시험 기록</strong> — 휴대폰 모델·One UI 버전, 워치 앱 버전, Zero 2를 연결한 기기, 센서 체크 상태를 적으세요. 그 옆에 ‘패널 꺼짐’, ‘정답 표시’, ‘평가 한 건’을 각각 기록하면 어느 단계까지 작동했는지 알 수 있습니다.</li>
+</ul>
+</section></main></div></body></html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410"
+     role="img" aria-labelledby="review-title review-desc" xml:lang="ko">
+  <title id="review-title">휴대폰에 연결한 Zero 2로 단어 카드 한 장 복습하기</title>
+  <desc id="review-desc">Anki 덱으로 복습 모드에서 워치에 질문 retain이 그려지면 표시 확인을 보낸다. 사용자가 휴대폰에 연결한 Zero 2의 B 버튼을 누르면 워치에 정답 유지하다가 표시되고 다시 확인 신호가 전송된다. 정답을 읽은 뒤 B를 한 번 더 누르면 알맞음으로 평가한다. 같은 휴대폰의 AnkiDroid가 평가를 한 번 기록하고 다음 복습 차례의 카드를 워치로 보낸다.</desc>
+  <defs>
+    <marker id="review-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1.5 1.5 L8 5 L1.5 8.5" fill="none" stroke="#276759" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g font-family="Noto Sans CJK KR, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#163d37">
+    <rect x="2" y="2" width="756" height="406" rx="14" fill="#fbfdfb" stroke="#c4d8d0"/>
+    <g text-anchor="middle" font-size="21" font-weight="700">
+      <text x="159" y="35">워치 · Anki 덱으로 복습</text>
+      <text x="601" y="35">휴대폰 · Zero 2 연결</text>
+    </g>
+    <g stroke-width="1.4">
+      <rect x="24" y="52" width="270" height="70" rx="9" fill="#e2f4e9" stroke="#80ad98"/>
+      <rect x="466" y="52" width="270" height="70" rx="9" fill="white" stroke="#9ab5aa"/>
+      <rect x="24" y="169" width="270" height="70" rx="9" fill="#edf7f1" stroke="#80ad98"/>
+      <rect x="466" y="169" width="270" height="70" rx="9" fill="white" stroke="#9ab5aa"/>
+      <rect x="466" y="279" width="270" height="70" rx="9" fill="#fff0cd" stroke="#c8a65e"/>
+      <rect x="24" y="279" width="270" height="70" rx="9" fill="#f2f7f4" stroke="#91afa0"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="159" y="78" font-size="16">질문</text>
+      <text x="159" y="107" font-size="25" font-weight="700">retain</text>
+      <text x="601" y="81" font-size="19" font-weight="700">Zero 2의 B 누르기</text>
+      <text x="601" y="106" font-size="16">정답 공개</text>
+      <text x="159" y="195" font-size="16">정답</text>
+      <text x="159" y="224" font-size="24" font-weight="700">유지하다</text>
+      <text x="601" y="198" font-size="19" font-weight="700">B 한 번 더 누르기</text>
+      <text x="601" y="223" font-size="16">알맞음(Good) 선택</text>
+      <text x="601" y="309" font-size="20" font-weight="700" fill="#634819">평가 1회 저장</text>
+      <text x="601" y="334" font-size="16" fill="#634819">같은 휴대폰의 AnkiDroid</text>
+      <text x="159" y="309" font-size="20" font-weight="700">다음 카드</text>
+      <text x="159" y="334" font-size="16">복습 차례에 맞춰 표시</text>
+      <g font-size="15" fill="#285e51">
+        <text x="380" y="80">표시 확인</text>
+        <text x="380" y="140">정답 전송</text>
+        <text x="380" y="197">표시 확인</text>
+        <text x="380" y="307">다음 카드 전송</text>
+      </g>
+    </g>
+    <g stroke="#276759" stroke-width="2" fill="none" marker-end="url(#review-arrow)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M301 91 H459"/>
+      <path d="M601 127 V148 H159 V161"/>
+      <path d="M301 208 H459"/>
+      <path d="M601 245 V271"/>
+      <path d="M458 318 H301"/>
+    </g>
+    <path d="M24 366 H736" fill="none" stroke="#c4d8d0"/>
+    <text x="380" y="391" text-anchor="middle" font-size="16" fill="#39594f">표시 확인(ACK)은 워치가 질문 또는 정답을 화면에 그린 뒤 보내는 신호입니다.</text>
+  </g>
+</svg>

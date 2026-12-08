@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.wristscreen.phone'
+    compileSdk 35
+    sourceSets.main.java.srcDir rootProject.file('controls/src/main/java')
+
+    defaultConfig {
+        applicationId 'io.github.wristscreen.phone'
+        minSdk 30
+        targetSdk 35
+        versionCode 10
+        versionName '2.0'
+    }
+}
+
+dependencies {
+    implementation project(':shared')
+}

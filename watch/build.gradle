@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.wristscreen.watch'
+    compileSdk 35
+    sourceSets.main.java.srcDir rootProject.file('controls/src/main/java')
+
+    defaultConfig {
+        applicationId 'io.github.wristscreen.watch'
+        minSdk 30
+        targetSdk 35
+        versionCode 11
+        versionName '2.0.1'
+    }
+}
+
+dependencies {
+    implementation project(':shared')
+}
